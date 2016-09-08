@@ -10,3 +10,6 @@ login page:
 
 Registration page:
 [register](https://github.com/palepnaren/Ase_lab_2/blob/master/source/registration.html)
+
+Direction page:
+[route](https://github.com/palepnaren/Ase_lab_2/blob/master/documentation/direction.png)
