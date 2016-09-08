@@ -13,3 +13,6 @@ Registration page:
 
 Direction page:
 [route](https://github.com/palepnaren/Ase_lab_2/blob/master/documentation/direction.png)
+
+Weather page:
+[climate](https://github.com/palepnaren/Ase_lab_2/blob/master/documentation/weather.png)
