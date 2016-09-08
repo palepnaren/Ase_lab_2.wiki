@@ -7,3 +7,6 @@ Home page:
 
 login page:
 [login](https://github.com/palepnaren/Ase_lab_2/blob/master/documentation/login.png)
+
+Registration page:
+[register](https://github.com/palepnaren/Ase_lab_2/blob/master/source/registration.html)
